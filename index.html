@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación con divs</title>
+        <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-straight/css/uicons-solid-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+        <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <!-- COLOCA TU LOGO AQUÍ -->
+                <a href="index.html">
+                    <img src="img/loggo.jpeg"  alt="Coloca tu logo aqui">
+                </a>
+            </div>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fi fi-sr-home"></i>Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#"><i class="fi fi-ss-settings"></i>Servicios ▾</a>
+                        <ul class="dropdown-content">
+                            <li><a href="PAN">PAN</a></li>
+                            <li><a href="POSTRES">POSTRES</a></li>
+                            <li><a href="INFO">INFORMACION</a></li>
+                        </ul>
+                    </li>
+            
+
+                    <li><a href="proyecto"><i class="fi fi-sr-envelope"></i>Proyectos</a>
+                    <ul class="dropdown-content">
+                        <li><a href="Cursos">Cursos</a></li>
+                        <li><a href="Diseños">Diseños</a></li>
+                      </ul>
+                 </li>
+                    <li><a href="#"><i class="fi fi-sr-phone-call"></i>Contacto</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Banner Principal -->
+<div class="swiper mainBanner">
+    <div class="swiper-wrapper">
+        
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+            <a href="#" class="banner-link">
+                <img src="img/11.jpg" alt="Oferta 1">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>El pan te endulza la vida</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+            <a href="#" class="banner-link">
+                <img src="img/22.jpg" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Disfruta cada momento</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+            <a href="#" class="banner-link">
+                <img src="img/333.jpg" alt="Oferta 3">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>No hay pan que por bien no venga</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+         <!-- Slide 4 -->
+        <div class="swiper-slide">
+            <a href="#" class="banner-link">
+                <img src="img/44.avif" alt="Oferta 4">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Al pan,pan y al vino,vino</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+         <!-- Slide 5 -->
+        <div class="swiper-slide">
+            <a href="#" class="banner-link">
+                <img src="img/55.webp" alt="Oferta 5">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Pan ricos</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+         <!-- Slide 6 -->
+        <div class="swiper-slide">
+            <a href="#" class="banner-link">
+                <img src="img/666.jpg"Oferta 6">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Distruta cada pedazo de pan</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Controles -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+</div>
+    <main class="container" style="padding: 100px 0;">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Panaderia</h1>
+        <p style="font-size: 1.2rem; max-width: 600px;">Que es la panadería. Es mucho más que un simple negocio, es un arte que requiere pasión, habilidad y dedicación. En esencia, se refiere a la producción y venta de productos horneados, especialmente panes y panecillos.
+        </p>
+    <!-- SECCIÓN DE NOTICIAS Y EVENTOS -->
+        <section class="seccion-info">
+            
+            <!-- FILA DE 2 CUADROS (Noticias Destacadas) -->
+            <h2 class="titulo-seccion">Tipos de pan</h2>
+            <div class="contenedor-dos">
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder"><img src="img/concha.jpg" alt="" srcset=""></div>
+                    <h3>Pan mas popular</h3>
+                    <p>Una joya de la repostería mexicana
+No importa si eres del norte o del sur del país, hay un pan que une a los mexicanos con solo verlo: la concha. Ese pan redondo con cobertura crujiente, que se asoma con orgullo desde las vitrinas de cualquier panadería de barrio o incluso en cafeterías más modernas. La concha no solo es un clásico: es un símbolo. Y en la panadería Buñuelo, lo tienen clarísimo.</p>
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+                <div class=Una joya de la repostería mexicana
+."cuadro cuadro-grande">
+                    <div class="imagen-placeholder"><img src="img/tres.jpg" alt="" srcset=""></div>
+                    <h3>Patel de tres leches</h3>
+                    <p>Cuando se tiene antojo de un postre, no hay como un pastel para endulzarnos el día. Los hay de muchos sabores, chocolate, vainilla, frutas, etc., pero uno de los favoritos de los mexicanos es el exquisito pastel de tres leches.
+</p>  
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+            </div>
+
+            <!-- FILA DE 3 CUADROS (Eventos o Info Rápida) -->
+            <h2 class="titulo-seccion">Muestras de Productos</h2>
+            <div class="contenedor-tres">
+    <!-- Cuadro con Imagen -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/kjbkh.jpg" alt=" 100" srcset="">
+        </div>
+        <h4>Podemos hacer tu postre favorito</h4>
+        <p>8am-9pm</p>
+    </div>
+
+    <!-- Cuadro con Video -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <video controls>
+                <source src="img/WhatsApp Video 2026-05-21 at 10.07.28 PM.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+        </div>
+        <h4>Preparación del mejor pan</h4>
+        <p>$$$</p>
+    </div>
+
+    <!-- Cuadro con Info Rápida (Solo texto si quieres) -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/333.jpg" alt="Evento">
+        </div>
+        <h4>.</h4>
+        <p>Delicias/p>
+    </div>
+</div>
+</section>
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Av. de los Emprendedores 404</p>
+                    <p>📞 +52 933 102 52 62</p>
+                    <p>✉️ hola@tupagina.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Villahermosa, Tabasco</p>
+                    <p>México, CP 86000</p>
+                    <a href="#">Ver en Google Maps</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Aviso de Privacidad</a></li>
+                        <li><a href="#">Soporte al Cliente</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; meñissa cordova perez 3C. Todos los derechos reservados. 2026
+            </div>
+        </div>
+    </footer>
+    <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="banner.js"></script>
+</body>
+</html>
